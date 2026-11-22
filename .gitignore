@@ -19,3 +19,6 @@ pnpm-debug.log*
 .DS_Store
 
 temp.jpg
+
+# Roon pairing token (per machine)
+scripts/roon/config.json
