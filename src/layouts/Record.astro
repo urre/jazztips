@@ -119,6 +119,7 @@ const shareImage = ogimage ?? (image && shareImageUrl(image));
         }
 
         <RecordInfo artist={artist} title={title} label={label} year={year}>
+          <RecordCopyButton artist={artist} title={title} label={label} year={year} credits={credits} />
           {
             updatedDate && (
               <div class="updated">
@@ -158,14 +159,6 @@ const shareImage = ogimage ?? (image && shareImageUrl(image));
         />
 
         {artist && <AlsoAppearsOn musicians={credits} postId={postId} />}
-        <RecordCopyButton
-          artist={artist}
-          title={title}
-          label={label}
-          year={year}
-          credits={credits}
-          description={description}
-        />
       </div>
     </article>
   </main>
